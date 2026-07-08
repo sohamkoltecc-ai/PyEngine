@@ -1,5 +1,5 @@
 from engine import Game, Scene, Renderer, SpriteRenderer, Time, Input, Key, SpriteSheet, Animator, AnimationClip, AnimatorController, AnimatorState, AnimatorTransition, Rigidbody2D, BoxCollider2D, TileMap, AudioSource
-from game.spin import Spin
+from game.player import Player
 from game.enemy import Enemy
 import os
 game = Game(
@@ -169,7 +169,7 @@ def start():
     )
     
     player.add_component(
-        Spin()
+        Player()
     )
     
     hand.transform.x = 100
