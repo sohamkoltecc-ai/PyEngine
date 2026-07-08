@@ -67,7 +67,7 @@ assets/screenshots/game.png
 ## Clone Repository
 
 ```bash
-git clone [https://github.com/YOUR_USERNAME/PyEngine.git](https://github.com/sohamkoltecc-ai/PyEngineApi)
+git clone https://github.com/YOUR_USERNAME/PyEngine.git
 ```
 
 Go inside the folder.
