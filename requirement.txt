@@ -1,0 +1,15 @@
+# ============================
+# PyEngine Requirements
+# ============================
+
+# Raylib Python bindings
+raylib
+pyray
+
+# Image processing
+Pillow
+
+# Numerical operations
+numpy
+
+s
