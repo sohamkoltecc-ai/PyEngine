@@ -24,18 +24,18 @@ def start():
     print("Game Started")
     gun = scene.create_entity("Gun")
     player = scene.create_entity("Player")
-    enemy = scene.create_entity("Enemy")
-    hand = scene.create_entity("Enemy")
-    
+    hand = scene.create_entity("hand")
+    ground = scene.create_entity("ground")
+    enemy = scene.create_entity("enemy")
     tilemap = TileMap(scene, 32)
 
     # ground
     # for x in range(0, 20):
-    #     tilemap.set(x, 10, "assets/gun.png", solid=True)
+    #     tilemap.set(x, 10, "assets/ground.png", solid=True)
 
     # # floating platform
     # for x in range(5, 10):
-    #     tilemap.set(x, 7, "assets/gun.png", solid=True)
+    #     tilemap.set(x, 7, "assets/ground.png", solid=True)
     
     # player.add_component(
     #     SpriteRenderer("assets/Chicken.png")
@@ -71,17 +71,14 @@ def start():
         Animator()  
     )
 
-    walk = AnimationClip("Walk", fps=8, loop=True)
-    walk.add_frame(1)
-    walk.add_frame(3)
-    # walk.add_frame(6)
-    # walk.add_frame(7)
-
     idle = AnimationClip("Idle", fps=8, loop = True)
     idle.add_frame(0)
-    idle.add_frame(2)
-    # idle.add_frame(2)
-    # idle.add_frame(3)
+    idle.add_frame(1)
+
+    walk = AnimationClip("Walk", fps=8, loop=True)
+    walk.add_frame(2)
+    walk.add_frame(3)
+
     
     animator.add_clip(walk)
     animator.add_clip(idle)
@@ -137,19 +134,15 @@ def start():
         SpriteRenderer("assets/gun.png")
     )
     
-
-    
     enemy.add_component(
         SpriteRenderer("assets/enemy.png")
     )
+    
     
     hand.add_component(
-        SpriteRenderer("assets/enemy.png")
+        SpriteRenderer("assets/hand.png")
     )
     
-    enemy.add_component(
-        Enemy()
-    )
     
     enemy.add_component(
         BoxCollider2D(1200, 1200)
@@ -176,7 +169,7 @@ def start():
     hand.transform.y = 100
 
     scene.set_parent(player, hand)
-    # scene.set_parent(enemy, gun)
+    
     
     
 
