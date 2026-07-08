@@ -47,18 +47,6 @@ Current Features
 - Multiplayer Support
 - Shader Support
 
----
-
-# Screenshots
-
-
-
-Example:
-
-```
-assets/screenshots/editor.png
-assets/screenshots/game.png
-```
 
 ---
 
@@ -86,7 +74,7 @@ pip install -r requirements.txt
 Run a game.
 
 ```bash
-python game.py
+python run.py
 ```
 
 ---
@@ -98,20 +86,65 @@ PyEngine/
 
 │
 ├── engine/
-│   ├── core/
-│   ├── rendering/
-│   ├── physics/
-│   ├── input/
-│   ├── audio/
-│   ├── animation/
-│   └── utilities/
+│   ├── __init__.py
+│   ├── AnimationClip.py
+│   ├── Animator.py
+│   ├── AnimatorController.py
+│   ├── AnimatorState.py
+│   ├── AnimatorTransition.py
+│   ├── Audio.py
+│   └── AudioSource.py
+│   └── BoxCollider2D.py
+│   └── Camera.py
+│   └── CircleCollider2D.py
+│   └── Collision.py
+│   └── Game.py
+│   └── Input.py
+│   └── Key.py
+│   └── Layer.py
+│   └── Physic.py
+│   └── Renderer.py
+│   └── Rigidbody2D.py
+│   └── Scene.py
+│   └── Sprit.py
+│   └── SpritSheet.py
+│   └── Texture.py
+│   └── TileMap.py
+│   └── Time.py
+│   └── Transform.py
+│   └── assetmanager.py
+│   └── component.py
+│   └── entity.py
+│   └── spriterenderer.py
+│   └── window.py
 │
-├── assets/
+├── game/
+|    └── main.py
+|    └── player.py
+|    └── enemy.py
 │
 ├── requirements.txt
 │
 └── README.md
 ```
+
+## 📌 Note
+
+Before running the project, create an `assets` folder in the project root and add the required game assets.
+
+The project expects the following files:
+
+```
+assets/
+│
+├── player.png
+├── hand.png
+├── gun.png
+├── enemy.png
+└── ground.png
+```
+
+If these files are missing, the project may fail to load textures or display sprites correctly.
 
 ---
 
