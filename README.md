@@ -82,13 +82,8 @@ Install dependencies.
 pip install -r requirements.txt
 ```
 
-Run the editor.
 
-```bash
-python editor.py
-```
-
-or run a game.
+Run a game.
 
 ```bash
 python game.py
@@ -111,15 +106,7 @@ PyEngine/
 │   ├── animation/
 │   └── utilities/
 │
-├── editor/
-│
 ├── assets/
-│
-├── examples/
-│
-├── projects/
-│
-├── docs/
 │
 ├── requirements.txt
 │
