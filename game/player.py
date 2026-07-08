@@ -1,7 +1,7 @@
 from engine import Component, Time, Input, Key, Rigidbody2D, Audio
 
 
-class Spin(Component):
+class Player(Component):
 
 
     def __init__(self):
