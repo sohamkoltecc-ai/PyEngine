@@ -55,7 +55,7 @@ Current Features
 ## Clone Repository
 
 ```bash
-[git clone https://github.com/YOUR_USERNAME/PyEngine.git](https://github.com/sohamkoltecc-ai/PyEngine.git)
+https://github.com/sohamkoltecc-ai/PyEngine.git
 ```
 
 Go inside the folder.
